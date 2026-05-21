@@ -1,0 +1,26 @@
+{
+    "name": "NOXARA",
+    "short_name": "NOXARA",
+    "description": "Invest Smarter, Grow Faster - Platform Investasi Mining Digital",
+    "start_url": "/pages/dashboard.php",
+    "display": "standalone",
+    "background_color": "#0A0E1A",
+    "theme_color": "#0A0E1A",
+    "orientation": "portrait",
+    "icons": [
+        {
+            "src": "/assets/img/pwa/icon-192.svg",
+            "sizes": "192x192",
+            "type": "image/svg+xml",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "/assets/img/pwa/icon-512.svg",
+            "sizes": "512x512",
+            "type": "image/svg+xml",
+            "purpose": "any maskable"
+        }
+    ],
+    "categories": ["finance", "business"],
+    "lang": "id"
+}
